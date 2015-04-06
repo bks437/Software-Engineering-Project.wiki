@@ -7,7 +7,7 @@ During the first sprint, we will be setting up our GitHub repository, starting t
 
 Pranav Bhatt & Travis Hendrichs: HTML for Basic Info pages 1 and 2. Link: [Basic Info HTML](https://github.com/bks437/Software-Engineering-Project/blob/master/basic_info.html)
 
-Sonjie Wang: HTML for International page. Link: [is_international] (https://github.com/bks437/Software-Engineering-Project/blob/master/is_international.html)
+Sonjie Wang: HTML for International page. Link: [is_international HTML] (https://github.com/bks437/Software-Engineering-Project/blob/master/is_international.html)
 
 Weijian Li: HTML for Graduate/Undergraduate page. Link:
 
