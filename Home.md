@@ -1,5 +1,5 @@
 Welcome to the Software-Engineering-Project wiki!
-We are Group N.
+We are Group G.
 
 # **Sprint 1**
 
