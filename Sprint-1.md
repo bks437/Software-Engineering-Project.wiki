@@ -2,14 +2,28 @@ During the first sprint, we will be setting up our GitHub repository, starting t
 
 Our meeting was at the Student Center on Tuesday March 31. This week every member was able to make it to our meeting. The members of the group were in charge of the following:
 
-Pranav Bhatt & Travis Hendrichs: HTML(And CSS) for Basic Info pages 1 and 2. Link: [Basic Info HTML](https://github.com/bks437/Software-Engineering-Project/blob/master/basic_info.html) [CSS](https://github.com/bks437/Software-Engineering-Project/blob/master/style.css)[Basic Info 2](https://github.com/bks437/Software-Engineering-Project/blob/master/basic_info_ta_application.html) pkbcn6 055d5ab
+Pranav Bhatt & Travis Hendrichs: HTML(And CSS) for Basic Info pages 1 and 2. 
+Links: [Basic Info HTML](https://github.com/bks437/Software-Engineering-Project/blob/master/basic_info.html) [CSS](https://github.com/bks437/Software-Engineering-Project/blob/master/style.css)
+[Basic Info 2](https://github.com/bks437/Software-Engineering-Project/blob/master/basic_info_ta_application.html) 
+Pranav's Hash: a4a3ada
+Travis's Hash: 055d5ab
 
-Songjie Wang: HTML for International page. Link: [is_international HTML] (https://github.com/bks437/Software-Engineering-Project/blob/master/is_international.html) 6f9da92 
+Songjie Wang: HTML for International page. 
+Link: [is_international HTML] (https://github.com/bks437/Software-Engineering-Project/blob/master/is_international.html) 
+Hash: 6f9da92
 
-Weijian Li: HTML for Graduate/Undergraduate page. Link:[Graduate/Undergraduate](https://github.com/bks437/Software-Engineering-Project/blob/master/gradundergrad)1ef7871
+Weijian Li: HTML for Graduate/Undergraduate page. 
+Link:[Graduate/Undergraduate](https://github.com/bks437/Software-Engineering-Project/blob/master/gradundergrad)
+Hash: 1ef7871
 
-Siteng Cai: HTML for Courses page. Link:[Courses](https://github.com/bks437/Software-Engineering-Project/blob/master/Courses%20part.html)9341aab
+Siteng Cai: HTML for Courses page. 
+Link:[Courses](https://github.com/bks437/Software-Engineering-Project/blob/master/Courses%20part.html)
+Hash: 9341aab
 
-Brendon Sexe: In charge of setting up both the Wiki, and the GitHub Group repository. Then keeping both organized, and professional. Link: [GitHub Project Home Page](https://github.com/bks437/Software-Engineering-Project) d9e1695
+Brendon Sexe: In charge of setting up both the Wiki, and the GitHub Group repository. Then keeping both organized, and professional. 
+Link: [GitHub Project Home Page](https://github.com/bks437/Software-Engineering-Project) 
+Hash: d9e1695
 
-Ethan Watson: Creating the statements to create the tables of our database. Link: [DDL](https://github.com/bks437/Software-Engineering-Project/blob/master/DDL.sql)5b52308
+Ethan Watson: Creating the statements to create the tables of our database. 
+Link: [DDL](https://github.com/bks437/Software-Engineering-Project/blob/master/DDL.sql)
+Hash: 5b52308
