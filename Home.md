@@ -3,7 +3,9 @@ We are Group G.
 
 # **Sprint 1**
 
-During the first sprint, we will be setting up our GitHub repository, starting this Wiki page, creating the tables for the database, and writing the basic HTML for each page on the application form. We will then in later sprints make the pages look more appealing, and add function to them. This week, every member was able to make it to our meeting. The members of the group were in charge of the following:
+During the first sprint, we will be setting up our GitHub repository, starting this Wiki page, creating the tables for the database, and writing the basic HTML for each page on the application form. We will then in later sprints make the pages look more appealing, and add function to them. 
+
+Our meeting was at the Student Center on Tuesday March 31. This week every member was able to make it to our meeting. The members of the group were in charge of the following:
 
 Pranav Bhatt & Travis Hendrichs: HTML(And CSS) for Basic Info pages 1 and 2. Link: [Basic Info HTML](https://github.com/bks437/Software-Engineering-Project/blob/master/basic_info.html) [CSS](https://github.com/bks437/Software-Engineering-Project/blob/master/style.css)[Basic Info 2](https://github.com/bks437/Software-Engineering-Project/blob/master/basic_info_ta_application.html)
 
