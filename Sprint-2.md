@@ -6,7 +6,7 @@ Ethan Watson: Task: Re-initialize database, and migrate code to Openshift. Hash(
 
 Travis Hendrichs: Task: Link pages, and begin UI elements for professor/admin. Hash(es):
 
-Songjie Wang: Task: Create stub-calls for all interactive elements. Hash(es):
+Songjie Wang: Task: Create stub-calls for all interactive elements. Hash(es):a986925444884f828e5004ffb0488dd786fb808c
 
 Pranav Bhatt: Task: Link pages Hash(es):
 
