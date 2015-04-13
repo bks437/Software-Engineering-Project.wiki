@@ -2,7 +2,7 @@ During the second sprint we planned to create the registration and log-in pages 
 
 **Brendon Sexe:** Task: Create registration and log-in pages without CSS, and be in charge of the wiki. **Hashes:** 3a6e476dd83192f96112055b94dce1b23f7d3efd e3f0856c47c01de22f26c750d47d2bda3a268f54 4d918050711cb81b9b359a547503d2add23a346c 73dd0d9b0328efac8892aaee563bacf726e423f2 e50d5f7f86df14023d8fbb7ef859a8379c84a310 8e0535921de9d3b066c1093a921364b222fb8154
 
-**Ethan Watson:** Task: Re-initialize database, and migrate code to Openshift. **Hash(es):**
+**Ethan Watson:** Task: Re-initialize database, and migrate code to Openshift. **Hash(es):** 5b523086bd585fe3ded2ebdb9d117df336556165
 
 **Travis Hendrichs:** Task: Link pages, and begin UI elements for professor/admin. **Hash(es):**
 
