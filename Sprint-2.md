@@ -8,7 +8,7 @@ Travis Hendrichs: Task: Link pages, and begin UI elements for professor/admin. H
 
 Songjie Wang: Task: Create stub-calls for all interactive elements. Hash(es):a986925444884f828e5004ffb0488dd786fb808c
 
-Pranav Bhatt: Task: Cleanup/organize files, create external style sheets, redid courses/gradundergrad to be more user-friendly. Link pages Hash(es):
+Pranav Bhatt: Task: Cleanup/organize files, create external style sheets, redid courses/gradundergrad to be more user-friendly. Link pages Hash(es): 56bb23c690a171bb1e9ee38bdf77603c7dcb749f, d93db38348cd43bbc58bb3f0ae0ab920bb198758, 9a72bc71191f68cda2d27f92a58ffc03327a7097, 61c19e1ca6c7f44bb01f6ac97e47acb037c334d7
 
 Siteng Cai: Task: Create stub-calls for all interactive elements. Hash(es):
 
