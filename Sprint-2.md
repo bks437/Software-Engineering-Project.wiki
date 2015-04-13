@@ -12,4 +12,4 @@ During the second sprint we planned to create the registration and log-in pages 
 
 **Siteng Cai:** Task: Create stub-calls for all interactive elements. **Hash(es):**
 
-**Weijian Li:** Task: Create stub-calls for all interactive elements.** Hash(es):**
+**Weijian Li:** Task: Create stub-calls for all interactive elements. **Hash(es):**
