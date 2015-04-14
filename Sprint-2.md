@@ -14,3 +14,4 @@ During the second sprint we planned to create the registration and log-in pages 
 83d223adee641a50cef12286ced236b689b8a2d1
 
 **Weijian Li:** Task: Create stub-calls for all interactive elements. **Hash(es):**
+c1d06b01cce75491f885fb05dc9c5f9b14595ed6
