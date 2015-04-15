@@ -9,8 +9,7 @@ Pranav's Hash: a4a3ada
 Travis's Hash: 055d5ab
 
 Songjie Wang: HTML for International page. 
-Link: [is_international HTML] (https://github.com/bks437/Software-Engineering-Project/blob/master/is_international.html) 
-Hash: 6f9da92
+Link: [ef3f9b37b6b672dc553cc96781c39a52f58f9eea] (https://github.com/bks437/Software-Engineering-Project/commit/ef3f9b37b6b672dc553cc96781c39a52f58f9eea) 
 
 Weijian Li: HTML for Graduate/Undergraduate page. 
 Link:[Graduate/Undergraduate](https://github.com/bks437/Software-Engineering-Project/blob/master/gradundergrad)
