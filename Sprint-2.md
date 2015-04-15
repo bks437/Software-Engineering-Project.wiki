@@ -4,10 +4,8 @@ During the second sprint we planned to create the registration and log-in pages 
 
 **Ethan Watson:** Task: Re-initialize database, and migrate code to Openshift. **Hash(es):** 5b523086bd585fe3ded2ebdb9d117df336556165
 
-**Travis Hendrichs:** Task: Link pages, and begin UI elements for professor/admin. **Hash(es):** https://github.com/bks437/Software-Engineering-Project/commit/797b836ab79bdd3bb881da4c5300d283d1566591
-***
-https://github.com/bks437/Software-Engineering-Project/commit/797b836ab79bdd3bb881da4c5300d283d1566591
-
+**Travis Hendrichs:** Task: Link pages, and begin UI elements for professor/admin. **Hash(es):** 
+[797b836ab79bdd3bb881da4c5300d283d1566591](https://github.com/bks437/Software-Engineering-Project/commit/797b836ab79bdd3bb881da4c5300d283d1566591),[272940b4131b861b2fcd9a56ac3339c17e4bd967](https://github.com/bks437/Software-Engineering-Project/commit/272940b4131b861b2fcd9a56ac3339c17e4bd967)
 
 **Songjie Wang:** Task: Create stub-calls for all interactive elements. **Hash(es):**  Link: [a986925444884f828e5004ffb0488dd786fb808c] (https://github.com/bks437/Software-Engineering-Project/commit/a986925444884f828e5004ffb0488dd786fb808c)
 
