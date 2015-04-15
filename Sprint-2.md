@@ -6,7 +6,7 @@ During the second sprint we planned to create the registration and log-in pages 
 
 **Travis Hendrichs:** Task: Link pages, and begin UI elements for professor/admin. **Hash(es):** 797b836ab79bdd3bb881da4c5300d283d1566591, 272940b4131b861b2fcd9a56ac3339c17e4bd967
 
-**Songjie Wang:** Task: Create stub-calls for all interactive elements. **Hash(es):**  https://github.com/bks437/Software-Engineering-Project/commit/a986925444884f828e5004ffb0488dd786fb808c
+**Songjie Wang:** Task: Create stub-calls for all interactive elements. **Hash(es):**  Link: [a986925444884f828e5004ffb0488dd786fb808c] (https://github.com/bks437/Software-Engineering-Project/commit/a986925444884f828e5004ffb0488dd786fb808c)
 
 **Pranav Bhatt:** Task: Cleanup/organize files, create external style sheets, redid courses/gradundergrad to be more user-friendly. Link pages. **Hash(es):** 56bb23c690a171bb1e9ee38bdf77603c7dcb749f, d93db38348cd43bbc58bb3f0ae0ab920bb198758, 9a72bc71191f68cda2d27f92a58ffc03327a7097, 61c19e1ca6c7f44bb01f6ac97e47acb037c334d7
 
