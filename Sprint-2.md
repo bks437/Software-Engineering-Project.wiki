@@ -13,7 +13,7 @@ During the second sprint we planned to create the registration and log-in pages 
 **Pranav Bhatt:** Task: Cleanup/organize files, create external style sheets, redid courses/gradundergrad to be more user-friendly. Link pages. **Hash(es):** [56bb23c] (https://github.com/bks437/Software-Engineering-Project/commit/56bb23c690a171bb1e9ee38bdf77603c7dcb749f), [d93db38] (https://github.com/bks437/Software-Engineering-Project/commit/d93db38348cd43bbc58bb3f0ae0ab920bb198758), [9a72bc7] (https://github.com/bks437/Software-Engineering-Project/commit/9a72bc71191f68cda2d27f92a58ffc03327a7097), [61c19e1] (https://github.com/bks437/Software-Engineering-Project/commit/61c19e1ca6c7f44bb01f6ac97e47acb037c334d7)
 
 **Siteng Cai:** Task: Create stub-calls for all interactive elements. **Hash(es):**
-83d223adee641a50cef12286ced236b689b8a2d1
+[83d223adee641a50cef12286ced236b689b8a2d1](https://github.com/bks437/Software-Engineering-Project/commit/83d223adee641a50cef12286ced236b689b8a2d1)
 
 **Weijian Li:** Task: Create stub-calls for all interactive elements. **Hash(es):**
 c1d06b01cce75491f885fb05dc9c5f9b14595ed6
