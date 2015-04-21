@@ -17,6 +17,7 @@ Hashes:
 [901341a0aebf716e37c2b3b5deaf6859e709181f](https://github.com/bks437/Software-Engineering-Project/commit/901341a0aebf716e37c2b3b5deaf6859e709181f),[7a77e78a3fa5cd520187ebf1bc9c6fde43fe148b](https://github.com/bks437/Software-Engineering-Project/commit/7a77e78a3fa5cd520187ebf1bc9c6fde43fe148b),[39447532d912896a80dd30e8d902882f8d918f6c](https://github.com/bks437/Software-Engineering-Project/commit/39447532d912896a80dd30e8d902882f8d918f6c)
 
 Siteng Cai: Task: 
+[85a4dba69c40d0451248eee9a2a3067b354e7d19](https://github.com/bks437/Software-Engineering-Project/commit/85a4dba69c40d0451248eee9a2a3067b354e7d19)
 
 Weijian Li: Task: View forms, resume, comment, and request actions. Hashes:
 [a87f6182d4d23cb502e076f04be9c1267c08668d](https://github.com/bks437/Software-Engineering-Project/commit/a87f6182d4d23cb502e076f04be9c1267c08668d),[bfd672d0fba7ac74c0e8071ca584ef4f65177881](https://github.com/bks437/Software-Engineering-Project/commit/bfd672d0fba7ac74c0e8071ca584ef4f65177881), [bed3c5a9af7d529e399cb15ef542454cc57a7298](https://github.com/bks437/Software-Engineering-Project/commit/bed3c5a9af7d529e399cb15ef542454cc57a7298)
