@@ -7,6 +7,6 @@ openshift website: [https://sweapplication-groupg.rhcloud.com/phpSQL/](https://s
 
 [**Sprint 2**](https://github.com/bks437/Software-Engineering-Project/wiki/Sprint-2)
 
-**Sprint 3**
+**[Sprint 3](https://github.com/bks437/Software-Engineering-Project/wiki/Sprint-3)**
 
 **Sprint 4**
