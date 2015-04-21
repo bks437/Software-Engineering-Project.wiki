@@ -1,6 +1,6 @@
 During the third sprint we planned to figure out and create resume input, create the temporal aspect of the application not being available after a certain date, work on the database, write code to allow faculty to view forms and resumes, link pages, and migrate code to Openshift. Our meeting was at 2PM on Thursday April 16. Everyone showed up to the meeting. We discussed that we wanted all assigned tasks to be, if possible, finished by Sunday night. Although, we realize that not everyone can do that, so the official due date was Monday at midnight. We then assigned everyone their tasks for the next week which were as follows:
 
-Brendon Sexe: Task: Figure out and create resume input. Hashes:
+Brendon Sexe: Task: Figure out and create resume input. Hash:[55be1f8367e8d3201973cfa1a9fc8b63b8f798b6](https://github.com/bks437/Software-Engineering-Project/commit/55be1f8367e8d3201973cfa1a9fc8b63b8f798b6)
 
 Ethan Watson: Task: Get form inserting into database. Hashes:
 [54cea51652522f9eb9db2cd52eb7a88577a107e2](https://github.com/bks437/Software-Engineering-Project/commit/54cea51652522f9eb9db2cd52eb7a88577a107e2)
