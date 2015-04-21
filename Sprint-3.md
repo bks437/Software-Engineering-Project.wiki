@@ -12,8 +12,8 @@ Travis Hendrichs: Task: Helped link pages and tested open shift site. Hashes [27
 
 Songjie Wang: Task: 
 
-Pranav Bhatt: Task: Helped link pages and organized styles. Hashes:
-
+Pranav Bhatt: Task: Helped link pages and organized styles. 
+Hashes:
 [901341a0aebf716e37c2b3b5deaf6859e709181f](https://github.com/bks437/Software-Engineering-Project/commit/901341a0aebf716e37c2b3b5deaf6859e709181f),[7a77e78a3fa5cd520187ebf1bc9c6fde43fe148b](https://github.com/bks437/Software-Engineering-Project/commit/7a77e78a3fa5cd520187ebf1bc9c6fde43fe148b),[39447532d912896a80dd30e8d902882f8d918f6c](https://github.com/bks437/Software-Engineering-Project/commit/39447532d912896a80dd30e8d902882f8d918f6c)
 
 Siteng Cai: Task: 
