@@ -10,7 +10,7 @@ Ethan Watson: Task: Get form inserting into database. Hashes:
 
 Travis Hendrichs: Task: Helped link pages and tested open shift site. Hashes [276b177de6dce302f7d5f09795d526487708f35c](https://github.com/bks437/Software-Engineering-Project/commit/276b177de6dce302f7d5f09795d526487708f35c),[dce3585e6f2a2d43ed9035b6973c93ea564c797f](https://github.com/bks437/Software-Engineering-Project/commit/dce3585e6f2a2d43ed9035b6973c93ea564c797f)
 
-Songjie Wang: Task: Edit professor page with PHP scripts for searching students and courses, helped updating application form pages. [79abb17e5fa807eb05d6ceeaff406b5dadc9f091](https://github.com/bks437/Software-Engineering-Project/commit/79abb17e5fa807eb05d6ceeaff406b5dadc9f091) [766df2a3dd66bb0989bbfd7b18e9b5107995bf86] (https://github.com/bks437/Software-Engineering-Project/commit/766df2a3dd66bb0989bbfd7b18e9b5107995bf86)
+Songjie Wang: Task: Edit professor page with PHP scripts for searching students and courses, helped updating application form pages. [79abb17e5fa807eb05d6ceeaff406b5dadc9f091](https://github.com/bks437/Software-Engineering-Project/commit/79abb17e5fa807eb05d6ceeaff406b5dadc9f091) [766df2a3dd66bb0989bbfd7b18e9b5107995bf86] (https://github.com/bks437/Software-Engineering-Project/commit/766df2a3dd66bb0989bbfd7b18e9b5107995bf86)[8b7852cc5fd245f04f2aa21773cd5a1dca4a3dc0](https://github.com/bks437/Software-Engineering-Project/commit/8b7852cc5fd245f04f2aa21773cd5a1dca4a3dc0)[5061684791d7c7eb6951881712dbddb2d1d9806f](https://github.com/bks437/Software-Engineering-Project/commit/5061684791d7c7eb6951881712dbddb2d1d9806f)
 
 Pranav Bhatt: Task: Helped link pages and organized styles. 
 Hashes:
