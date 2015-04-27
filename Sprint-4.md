@@ -18,4 +18,4 @@ Pranav Bhatt: Task:
 
 Siteng Cai: Task:
 
-Weijian Li: Task: 
+Weijian Li: Task: Updated update page and home page.
