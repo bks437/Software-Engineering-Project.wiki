@@ -2,7 +2,9 @@ During the fourth sprint we planned to (enter tasks here). Our meeting was at 3P
 
 Brendon Sexe: Task: 
 
-Ethan Watson: Task: 
+Ethan Watson: Task: Create the admin tasks
+[a265a2f0cab0c8397ce25e0ea4633e26d4373e48](https://github.com/bks437/Software-Engineering-Project/commit/a265a2f0cab0c8397ce25e0ea4633e26d4373e48)
+[5261a2fcd42cbfbf7a75624e5012e55318005c30](https://github.com/bks437/Software-Engineering-Project/commit/5261a2fcd42cbfbf7a75624e5012e55318005c30)
 
 Travis Hendrichs: Task: 
 
