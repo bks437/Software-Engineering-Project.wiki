@@ -9,4 +9,4 @@ openshift website: [sweapplication-groupg](https://sweapplication-groupg.rhcloud
 
 **[Sprint 3](https://github.com/bks437/Software-Engineering-Project/wiki/Sprint-3)**
 
-**Sprint 4**
+**[Sprint 4](https://github.com/bks437/Software-Engineering-Project/wiki/Sprint-4)**
