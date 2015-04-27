@@ -14,7 +14,12 @@ Songjie Wang: Task: Updated professor_page and created professor action pages
 [e3dd73d0ef909b26aebf6cf79259600632ba4179](https://github.com/bks437/Software-Engineering-Project/commit/e3dd73d0ef909b26aebf6cf79259600632ba4179)
 [18e48a47c801f41b6eeaa725622f193424097cab](https://github.com/bks437/Software-Engineering-Project/commit/18e48a47c801f41b6eeaa725622f193424097cab)
 
-Pranav Bhatt: Task: 
+Pranav Bhatt: Task: Update CSS/js and fix formatting errors
+**Hashes:** [ae9434dfd5829af68d271a991996953638b30ff2](https://github.com/bks437/Software-Engineering-Project/commit/ae9434dfd5829af68d271a991996953638b30ff2)
+[7e7b9ad88b7c79bde80c1b98a01910f71f8ecf0b](https://github.com/bks437/Software-Engineering-Project/commit/7e7b9ad88b7c79bde80c1b98a01910f71f8ecf0b)
+[9d83d76d88455332f93afa07e79a8978565678af](https://github.com/bks437/Software-Engineering-Project/commit/9d83d76d88455332f93afa07e79a8978565678af)
+[b3e142eceac6e866089c23a691990eba1feeb548](https://github.com/bks437/Software-Engineering-Project/commit/b3e142eceac6e866089c23a691990eba1feeb548)
+[d0c6fe1eb59c3494b209af1564759224c4a3e5c8](https://github.com/bks437/Software-Engineering-Project/commit/d0c6fe1eb59c3494b209af1564759224c4a3e5c8)
 
 Siteng Cai: Task:
 
