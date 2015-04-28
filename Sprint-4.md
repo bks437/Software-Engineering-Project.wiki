@@ -25,4 +25,12 @@ Siteng Cai: Task: add authorities to different users
 
 Hashes:[0e506c9a2797905a04ae140686944bf790e44e45](https://github.com/bks437/Software-Engineering-Project/commit/0e506c9a2797905a04ae140686944bf790e44e45)
 
-Weijian Li: Task: Updated update page and home page.
+Weijian Li: Task: Updated home page to print out the table and try to link with update page.
+Hashes:
+[8f54020a213ca47ecdb9b35c70c289c93effb879](https://github.com/bks437/Software-Engineering-Project/commit/8f54020a213ca47ecdb9b35c70c289c93effb879 )
+[0c25dcd992ada5ec9caeefe2796e2f9b45dfc283](https://github.com/bks437/Software-Engineering-Project/commit/0c25dcd992ada5ec9caeefe2796e2f9b45dfc283)
+[865aa8879af781e1ee57e3f8ffa844d11cc9a82a](https://github.com/bks437/Software-Engineering-Project/commit/865aa8879af781e1ee57e3f8ffa844d11cc9a82a)
+[5f0cfdd20056a275b3fceec84e2fc4e1116ff448](https://github.com/bks437/Software-Engineering-Project/commit/5f0cfdd20056a275b3fceec84e2fc4e1116ff448)
+[5f0cfdd20056a275b3fceec84e2fc4e1116ff448](https://github.com/bks437/Software-Engineering-Project/commit/5f0cfdd20056a275b3fceec84e2fc4e1116ff448)
+[6109b9ca03ef444077c69cd5d54ebe7b4349d49f](https://github.com/bks437/Software-Engineering-Project/commit/6109b9ca03ef444077c69cd5d54ebe7b4349d49f)
+[117f22e061bda3e760610812555f60e0d4e0113a](https://github.com/bks437/Software-Engineering-Project/commit/117f22e061bda3e760610812555f60e0d4e0113a)
