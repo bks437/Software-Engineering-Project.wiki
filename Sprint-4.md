@@ -22,6 +22,7 @@ Pranav Bhatt: Task: Update CSS/js and fix formatting errors
 [d0c6fe1eb59c3494b209af1564759224c4a3e5c8](https://github.com/bks437/Software-Engineering-Project/commit/d0c6fe1eb59c3494b209af1564759224c4a3e5c8)
 
 Siteng Cai: Task: add authorities to different users
-Hashes:
-[0e506c9a2797905a04ae140686944bf790e44e45](https://github.com/bks437/Software-Engineering-Project/commit/0e506c9a2797905a04ae140686944bf790e44e45)
+
+Hashes:[0e506c9a2797905a04ae140686944bf790e44e45](https://github.com/bks437/Software-Engineering-Project/commit/0e506c9a2797905a04ae140686944bf790e44e45)
+
 Weijian Li: Task: Updated update page and home page.
