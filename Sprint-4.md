@@ -10,7 +10,7 @@ Ethan Watson: Task: Create the admin tasks
 **Hashes:** [a265a2f0cab0c8397ce25e0ea4633e26d4373e48](https://github.com/bks437/Software-Engineering-Project/commit/a265a2f0cab0c8397ce25e0ea4633e26d4373e48)
 [5261a2fcd42cbfbf7a75624e5012e55318005c30](https://github.com/bks437/Software-Engineering-Project/commit/5261a2fcd42cbfbf7a75624e5012e55318005c30)
 
-Travis Hendrichs: Task: 
+Travis Hendrichs: Task: [97c88bd04d69c7ebf9d743117bd69017ca72017d](https://github.com/bks437/Software-Engineering-Project/commit/97c88bd04d69c7ebf9d743117bd69017ca72017d),[50a12da49822fa1898818ba1087c1063cc3d3e49](https://github.com/bks437/Software-Engineering-Project/commit/50a12da49822fa1898818ba1087c1063cc3d3e49)
 
 Songjie Wang: Task: Updated professor_page and created professor action pages **Hashes:**
 [8b7852cc5fd245f04f2aa21773cd5a1dca4a3dc0](https://github.com/bks437/Software-Engineering-Project/commit/8b7852cc5fd245f04f2aa21773cd5a1dca4a3dc0)
