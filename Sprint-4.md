@@ -12,11 +12,12 @@ Ethan Watson: Task: Create the admin tasks
 
 Travis Hendrichs: Task: [97c88bd04d69c7ebf9d743117bd69017ca72017d](https://github.com/bks437/Software-Engineering-Project/commit/97c88bd04d69c7ebf9d743117bd69017ca72017d),[50a12da49822fa1898818ba1087c1063cc3d3e49](https://github.com/bks437/Software-Engineering-Project/commit/50a12da49822fa1898818ba1087c1063cc3d3e49)
 
-Songjie Wang: Task: Updated professor_page and created professor action pages **Hashes:**
+Songjie Wang: Task: Updated professor_page, created professor and admin functionality pages **Hashes:**
 [8b7852cc5fd245f04f2aa21773cd5a1dca4a3dc0](https://github.com/bks437/Software-Engineering-Project/commit/8b7852cc5fd245f04f2aa21773cd5a1dca4a3dc0)
 [98c6dd29b3989b044d3493a8b150e817be568cf0](https://github.com/bks437/Software-Engineering-Project/commit/98c6dd29b3989b044d3493a8b150e817be568cf0)
 [e3dd73d0ef909b26aebf6cf79259600632ba4179](https://github.com/bks437/Software-Engineering-Project/commit/e3dd73d0ef909b26aebf6cf79259600632ba4179)
 [18e48a47c801f41b6eeaa725622f193424097cab](https://github.com/bks437/Software-Engineering-Project/commit/18e48a47c801f41b6eeaa725622f193424097cab)
+[d060a500f5a2fbd2f948c13d4fdbfc81f2e355ea](https://github.com/bks437/Software-Engineering-Project/commit/d060a500f5a2fbd2f948c13d4fdbfc81f2e355ea)
 
 Pranav Bhatt: Task: Update CSS/js and fix formatting errors
 **Hashes:** [ae9434dfd5829af68d271a991996953638b30ff2](https://github.com/bks437/Software-Engineering-Project/commit/ae9434dfd5829af68d271a991996953638b30ff2)
